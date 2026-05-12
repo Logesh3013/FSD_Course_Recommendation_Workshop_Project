@@ -1,0 +1,22 @@
+.rec-page .page-head h1 {
+  margin: 0 0 0.5rem;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 2rem;
+}
+
+.rec-sub {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  max-width: 50ch;
+}
+
+.interest-line {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.banner-error {
+  color: var(--danger);
+  margin-bottom: 1rem;
+}

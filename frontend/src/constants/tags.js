@@ -1,0 +1,31 @@
+/**
+ * Available interest / filter tags (aligned with seeded course tags).
+ */
+export const ALL_TAGS = [
+  "react",
+  "javascript",
+  "typescript",
+  "frontend",
+  "web",
+  "node",
+  "backend",
+  "mongodb",
+  "api",
+  "graphql",
+  "python",
+  "data-science",
+  "machine-learning",
+  "design",
+  "ui",
+  "figma",
+  "aws",
+  "cloud",
+  "devops",
+  "docker",
+  "kubernetes",
+  "css",
+  "tailwind",
+  "security",
+  "networking",
+  "database",
+];
